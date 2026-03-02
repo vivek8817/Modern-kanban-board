@@ -7,8 +7,48 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
 
+    <main>
+        <nav>
+        <div id="left">Kanban</div>
+        <div id="right"><button id="toggle-modal">Add new Task</button></div>
+        </nav>
+        <section class="board">
+            <div id="todo" class="task-column">
+                <div class="heading">
+                    <div class="left">Todo</div>
+                    <div class="right">Count</div>
+                </div>
+                <div draggable="true" class="task">
+                        <h2>Task 1</h2>
+                        <p>Description</p>
+                        <button>Delete</button>
+                </div>
+            </div>
+            <div  id="progress" class="task-column">
+                <div class="heading">
+                    <div class="left">In Progess</div>
+                    <div class="rigght">Count</div>
+                </div>
+            </div>
+            <div id="done" class="task-column">
+                <div class="heading">
+                    <div class="left">Done</div>
+                    <div class="rigght">Count</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <div class="modal add-new-task">
+        <div class="bg"></div>
+        <div class="center">
+            <input type="text" placeholder="task title">
+        <textarea placeholder="Task Descript" id=""></textarea>
+        <button id="add-new-task" class="add-task-button">Add Task</button>
+    
+        </div>
+        </div>
 
 
     <script src="script.js"></script>
